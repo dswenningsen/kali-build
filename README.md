@@ -33,8 +33,8 @@ Follow this order exactly in a fresh terminal:
 8. Install role dependencies
 	- `ansible-galaxy install -r requirements.yml`
 9. Install prep for gh
-	- ```bash
-   (type -p wget >/dev/null || (sudo apt update && sudo apt install wget -y)) \
+```bash
+ (type -p wget >/dev/null || (sudo apt update && sudo apt install wget -y)) \
 && sudo mkdir -p -m 755 /etc/apt/keyrings \
 && wget -qO- https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo tee /etc/apt/keyrings/githubcli-archive-keyring.gpg > /dev/null \
 && sudo chmod go+r /etc/apt/keyrings/githubcli-archive-keyring.gpg \
